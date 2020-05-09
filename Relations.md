@@ -2,6 +2,18 @@
 
 The relations plugin is heavily inspired by [Laravel Eloquent](https://laravel.com/docs/7.x/eloquent-relationships#introduction). Kex borrows the naming conventions, database schema, and event argument names from Eloquent. If some concepts in this wiki page are not clear enough it's possible that the Eloquent docs will clear them up to you.
 
+## TOC
+
+- [Declaring relations](#declaring-relations)
+- [Querying relations](#querying-relations)
+- [Nested relations](#nested-relations)
+- [Modifying the include query](#modifying-the-include-query)
+- [Supported relations](#supported-relations)
+  - [HasOne](#hasone)
+  - [HasMany](#hasmany)
+  - [BelongsTo](#belongsto)
+  - [BelongsToMany](#belongstomany)
+
 ## Declaring relations
 
 ```js
