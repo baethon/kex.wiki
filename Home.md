@@ -7,10 +7,7 @@
 - [timestamps](https://github.com/baethon/kex/wiki/Timestamps)
 - [soft-deletes](https://github.com/baethon/kex/wiki/Soft-deletes)
 - [scopes](https://github.com/baethon/kex/wiki/Scopes)
-- custom queries
-  - `find()`
-  - `findOrFail()`
-  - `firstOrFail()`
+- [query utilities](https://github.com/baethon/kex/wiki/Query-utilities)
 
 ### Advanced topics
 
