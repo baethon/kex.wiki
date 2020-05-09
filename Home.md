@@ -4,7 +4,7 @@ Welcome to the kex wiki!
 
 ### General topics
 
-- configuration
+- [configuration](https://github.com/baethon/kex/wiki/Configuration)
 - relations
 - timestamps
 - soft-deletes
