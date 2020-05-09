@@ -13,5 +13,5 @@
 
 - custom knex client resolver
 - extending model
-- plugins
+- [plugins](https://github.com/baethon/kex/wiki/Plugins)
  
