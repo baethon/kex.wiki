@@ -5,7 +5,12 @@ The relations plugin is heavily inspired by [Laravel Eloquent](https://laravel.c
 ## Declaring relations
 
 ```js
-const { HasMany, HasOne, BelongsTo, BelongsToMany } = require('@baethon/kex')
+const { 
+  HasMany, 
+  HasOne, 
+  BelongsTo, 
+  BelongsToMany 
+} = require('@baethon/kex')
 
 const User = kex.createModel('User', {
   relations: {
@@ -139,3 +144,66 @@ The `HasMany` relation supports the following options:
 
 - `foreignKey` (_optional_; `String`)
 - `localKey` (_optional_; `String`; default: `id`)
+
+### `BelongsTo`
+
+One-to-one relation where the base model is a "child" of the related model.
+
+```js
+const { BelongsTo } = require('@baethon/kex')
+
+const User = kex.createModel('User', {
+  relations: {
+    settings: new BelongsTo('Organization', /** options */)
+  }
+})
+```
+
+**Example table schema:**
+
+```
++---------------+           +------------------------------+
+| organization  |           |            users             |
++---------------+           +------------------------------+
+| id (otherKey) | <---      | id                           |
+|               |     \---- | organization_id (foreignKey) |
++---------------+           +------------------------------+
+```
+
+The `BelongsTo` relation supports the following options:
+
+- `otherKey` (_optional_; `String`; default: `id`)
+- `foreignKey` (_optional_; `String`)
+
+### `BelongsToMany`
+
+Many-to-many relation which requires a pivot table to associate the models.
+
+```js
+const { BelongsToMany } = require('@baethon/kex')
+
+const User = kex.createModel('User', {
+  relations: {
+    tags: new BelongsToMany('Tag', /** options **/)
+  }
+})
+```
+
+**Example table schema:**
+
+```
++-----------------+      +---------------------------+      +----------------+
+|      tags       |      |     tag_user (table)      |      |     users      |
++-----------------+      +---------------------------+      +----------------+
+| id (relatedKey) | <-   | user_id (foreignPivotKey) | ---> | id (parentKey) |
+|                 |   \- | tag_id (relatedPivotKey)  |      |                |
++-----------------+      +---------------------------+      +----------------+
+```
+
+The `BelongsToMany` relation supports the following options:
+
+- `table` (_optional_; `String`) the name of the pivot table; by default it's a snake_case version of models table names (in singular form) joined in alphabetical order
+- `foreignPivotKey` (_optional_; `String`)
+- `relatedPivotKey` (_optional_; `String`)
+- `parentKey` (_optional_; `String`)
+- `relatedKey` (_optional_; `String`)
