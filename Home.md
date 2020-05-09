@@ -15,5 +15,6 @@
 ### Advanced topics
 
 - custom knex client resolver
+- extending model
 - plugins
  
