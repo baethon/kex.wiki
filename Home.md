@@ -6,7 +6,7 @@
 - [relations](https://github.com/baethon/kex/wiki/Relations)
 - [timestamps](https://github.com/baethon/kex/wiki/Timestamps)
 - [soft-deletes](https://github.com/baethon/kex/wiki/Soft-deletes)
-- scopes
+- [scopes](https://github.com/baethon/kex/wiki/Scopes)
 - custom queries
   - `find()`
   - `findOrFail()`
