@@ -5,7 +5,7 @@ Welcome to the kex wiki!
 ### General topics
 
 - [configuration](https://github.com/baethon/kex/wiki/Configuration)
-- relations
+- [relations](https://github.com/baethon/kex/wiki/Relations)
 - timestamps
 - soft-deletes
 - scopes
