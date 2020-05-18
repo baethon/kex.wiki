@@ -8,6 +8,7 @@
 - [soft-deletes](https://github.com/baethon/kex/wiki/Soft-deletes)
 - [scopes](https://github.com/baethon/kex/wiki/Scopes)
 - [query utilities](https://github.com/baethon/kex/wiki/Query-utilities)
+- [events](https://github.com/baethon/kex/wiki/Events)
 
 ### Advanced topics
 
