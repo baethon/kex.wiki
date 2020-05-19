@@ -57,6 +57,14 @@ const usersList = await User.query()
 
 When using `include()`, kex will generate `N+1` queries (where `N` is the number of included relations).
 
+### Fetching related items for a single row
+
+Each relation will have in Model a query builder factory method. It creates a query builder, which allows fetching the related data.
+
+```js
+const team = await User.team(userId)
+```
+
 ## Nested relations
 
 You can `include()` the relations of relation.
