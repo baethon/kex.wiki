@@ -28,7 +28,7 @@ const User = kex.createModel('User', {
   relations: {
     messages: new HasMany('Message'),
     settings: new HasOne('Setting'),
-    team: new BelongsTo('Team',
+    team: new BelongsTo('Team'),
     tags: new BelongsToMany('Tag')
   }
 })
@@ -63,6 +63,7 @@ Each relation will have in Model a query builder factory method. It creates a qu
 
 ```js
 const team = await User.team(userId)
+const tags = await User.tags(userId)
 ```
 
 ## Nested relations
