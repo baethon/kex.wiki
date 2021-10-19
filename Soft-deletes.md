@@ -23,7 +23,7 @@ await User.query()
 ```js
 await User.query()
   .where('id', 1)
-  .delete({ force: true })
+  .delete({ trash: false })
 ```
 
 ### Fetching records
